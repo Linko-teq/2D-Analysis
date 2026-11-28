@@ -512,7 +512,7 @@
     }
   },
   "welcome": {
-    "title": "Bienvenue dans <span class=\"edubeam\">EduBeam</span> ! 🚀",
+    "title": "Bienvenue dans <span class=\"edubeam\">Linkoteq 2D Analysis</span> ! 🚀",
     "description": "Modélisez poutres, portiques et treillis et voyez leurs efforts internes pendant que vous dessinez.",
     "start": "Comment voulez-vous commencer ?",
     "showAround": "Faire le tour",

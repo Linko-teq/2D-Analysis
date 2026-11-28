@@ -512,7 +512,7 @@
     }
   },
   "welcome": {
-    "title": "Добро пожаловать в <span class=\"edubeam\">EduBeam</span>! 🚀",
+    "title": "Добро пожаловать в <span class=\"edubeam\">Linkoteq 2D Analysis</span>! 🚀",
     "description": "Моделируйте балки, рамы и фермы и смотрите внутренние усилия прямо во время рисования.",
     "start": "С чего начнём?",
     "showAround": "Показать интерфейс",

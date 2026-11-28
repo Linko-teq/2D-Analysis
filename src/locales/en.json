@@ -512,7 +512,7 @@
     }
   },
   "welcome": {
-    "title": "Welcome to <span class=\"edubeam\">EduBeam</span>! 🚀",
+    "title": "Welcome to <span class=\"edubeam\">Linkoteq 2D Analysis</span>! 🚀",
     "description": "Model beams, frames and trusses and see their internal forces as you draw.",
     "start": "How would you like to start?",
     "showAround": "Show me around",

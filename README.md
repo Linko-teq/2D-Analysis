@@ -1,3 +1,17 @@
+# Linkoteq 2D Analysis
+
+Independent Linkoteq distribution of EduBeam, based on upstream commit `6eb76635a0f7d42db59f1d60f439fd6bf9ce4575`. Original authors and GPL-3.0 license are retained.
+
+## Deployment
+
+Import this repository into Vercel using the Vite preset. Build: `npm run build`; output: `dist`. Proposed custom domain: `2danalysis.linkoteq.com` (requires hosting/DNS configuration). Analytics and Sentry are optional; see `.env.example`. No upstream telemetry is configured by default.
+
+## Validation
+
+The owner accepted the earlier conversation report of 772 passing tests, successful build/lint, reference calculations and browser Undo verification as the baseline. This is a historical report, not a rerun against this commit.
+
+## Upstream documentation and attribution
+
 <p align="center">
   <a href="https://run.edubeam.app">
     <img src="src/assets/logo.svg" alt="EduBeam logo" width="84" height="84">
@@ -201,3 +215,4 @@ Portuguese, Russian, Ukrainian, Turkish, Chinese, Japanese, Korean, Hindi, Indon
 ## License
 
 EduBeam is free software under the [GPL-3.0](LICENSE).
+

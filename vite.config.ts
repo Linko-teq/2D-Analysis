@@ -62,8 +62,8 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },
       manifest: {
-        name: 'EduBeam',
-        short_name: 'EduBeam',
+        name: 'Linkoteq 2D Analysis',
+        short_name: 'Linkoteq 2D',
         description:
           'Explore 2D structural analysis directly in your web browser – tailored for students and educators alike. Solve beam and truss structures.',
         theme_color: '#111133',
@@ -79,17 +79,12 @@ export default defineConfig({
          * asks for. The maskable one is padded to the safe zone so Android can crop it to
          * whatever shape the launcher uses without eating the mark.
          */
-        icons: [
-          { src: 'pwa-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'pwa-512.png', sizes: '512x512', type: 'image/png' },
-          { src: 'pwa-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
-        ],
+        icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
       },
     }),
-    sentryVitePlugin({
-      org: 'ctu-prague',
-      project: 'edubeam-app',
-    }),
+    ...(process.env.SENTRY_AUTH_TOKEN && process.env.SENTRY_ORG && process.env.SENTRY_PROJECT
+      ? [sentryVitePlugin({ org: process.env.SENTRY_ORG, project: process.env.SENTRY_PROJECT })]
+      : []),
   ],
 
   define: {
