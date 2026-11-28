@@ -79,7 +79,14 @@ export default defineConfig({
          * asks for. The maskable one is padded to the safe zone so Android can crop it to
          * whatever shape the launcher uses without eating the mark.
          */
-        icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
+        icons: [
+          {
+            src: 'https://www.linkoteq.com/linkoteq-engineering-technology-20261126.svg',
+            sizes: 'any',
+            type: 'image/svg+xml',
+            purpose: 'any',
+          },
+        ],
       },
     }),
     ...(process.env.SENTRY_AUTH_TOKEN && process.env.SENTRY_ORG && process.env.SENTRY_PROJECT
