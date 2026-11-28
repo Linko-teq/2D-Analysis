@@ -1,0 +1,416 @@
+{
+  "releases": [
+    {
+      "version": "1.4.0",
+      "title": "New Drawing, Tools & Report",
+      "date": "November 21, 2026",
+      "highlights": [
+        "A new drawing whose labels never overlap.",
+        "Point at a member to read N, V, M and the deflection there.",
+        "Add supports and loads straight from the toolbar.",
+        "Drag a load to move it.",
+        "Report tab: loads, internal forces and deflection, ready to print.",
+        "Node equilibrium: the forces on a node and their sums, written out step by step.",
+        "Dark mode, following your system or switched from the header.",
+        "Also: snapping to midpoints and thirds, load previews in dialogs, and a list of shortcuts."
+      ],
+      "tryIt": "newDrawing",
+      "media": [
+        {
+          "src": "/changelog/media/new-drawing.gif",
+          "alt": "The pointer moves along a frame's beam; the bending moment and deflection at the pointer show beside the diagrams",
+          "caption": "Values at the pointer"
+        },
+        {
+          "src": "/changelog/media/toolbar-loads.gif",
+          "alt": "A uniformly distributed load is chosen from the load tool's list, previewed in grey, and placed on a column with a click",
+          "caption": "Loads from the toolbar"
+        },
+        {
+          "src": "/changelog/media/snapping.gif",
+          "alt": "Placing a node: the pointer snaps to a node, a third point and the midpoint of a beam, then the node splits the beam there",
+          "caption": "Snapping"
+        },
+        {
+          "src": "/changelog/media/drag-load.gif",
+          "alt": "A trapezoidal load is dragged from the beam onto the left column and the results update",
+          "caption": "Drag a load"
+        },
+        {
+          "src": "/changelog/media/report-tab.png",
+          "alt": "A Report page of a propped cantilever: loads, shear force, bending moment and deflection stacked, with a guide line through the moment's maximum",
+          "caption": "Report tab"
+        },
+        {
+          "src": "/changelog/media/node-equilibrium.png",
+          "alt": "The equilibrium of a fixed node: the member cut off with N, V and M on its cut, the reactions, and the sums of forces and moments written out in symbols and numbers",
+          "caption": "Node equilibrium"
+        },
+        {
+          "src": "/changelog/media/dark-mode.png",
+          "alt": "EduBeam in dark mode: a frame with its bending moment, deformed shape and reactions on a dark canvas",
+          "caption": "Dark mode"
+        }
+      ],
+      "tag": "Latest"
+    },
+    {
+      "version": "1.3.4",
+      "title": "More Exact Results",
+      "date": "November 18, 2026",
+      "highlights": [
+        "Exact results for members that deform in shear: point loads, moments and trapezoidal loads.",
+        "Nodal loads on rotated supports act in the global axes.",
+        "Also: deleting selected loads removes the right ones."
+      ],
+      "contributors": [
+        {
+          "name": "Jan Vorisek",
+          "commits": 2,
+          "url": "https://github.com/janvorisek"
+        },
+        {
+          "name": "kelidas",
+          "commits": 1,
+          "url": "https://github.com/kelidas"
+        }
+      ]
+    },
+    {
+      "version": "1.3.3",
+      "title": "Diagram Styles & Sign Conventions",
+      "date": "November 12, 2026",
+      "highlights": [
+        "Hatched diagrams, drawn as by hand.",
+        "The polynomial degree of each segment.",
+        "Flip any diagram to the other side.",
+        "Share links can open with your diagrams on.",
+        "Also: easier picking of members, compact settings and fixes."
+      ],
+      "tryIt": "diagramStyles",
+      "media": [
+        {
+          "src": "/changelog/media/diagram-fill.gif",
+          "alt": "A simply supported beam's bending moment and shear force drawn solid, hatched across the beam with the degree of each segment, then as an outline",
+          "caption": "Hatching and degrees"
+        },
+        {
+          "src": "/changelog/media/diagram-sides.gif",
+          "alt": "The bending moment, shear force and normal force of a simply supported beam flipping to the other side",
+          "caption": "Flip the sides"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Jan Vorisek",
+          "commits": 6,
+          "url": "https://github.com/janvorisek"
+        }
+      ]
+    },
+    {
+      "version": "1.3.2",
+      "title": "New Languages & Calculations in Fields",
+      "date": "November 12, 2026",
+      "highlights": [
+        "Now in Japanese, Korean, Italian, Vietnamese, Indonesian and Hindi – pick yours on the welcome screen.",
+        "Type simple calculations such as 6/2 or 3*1.5 into number fields.",
+        "Share a model with a link about half as long.",
+        "Open .xml files saved by the original desktop EduBeam.",
+        "Also: paste copied parts at a typed offset, smoother zoom and image copying in Safari, Enter confirms dialogs, and clearer error messages."
+      ],
+      "contributors": [
+        {
+          "name": "Jan Vorisek",
+          "commits": 59,
+          "url": "https://github.com/janvorisek"
+        },
+        {
+          "name": "kelidas",
+          "commits": 13,
+          "url": "https://github.com/kelidas"
+        }
+      ]
+    },
+    {
+      "version": "1.3.1",
+      "title": "US Customary Units",
+      "date": "October 1, 2026",
+      "highlights": [
+        "Work in US customary units: switch between SI and US customary in Settings.",
+        "Choose your units and coordinate system on the welcome screen.",
+        "AISC sections and ASTM materials in the libraries.",
+        "Corrected stiffness of the IPE and HEA sections in the section library."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/us-customary-units.png",
+          "alt": "A 10 ft frame in kip and kip·ft, with the rulers and crosshair in feet and inches",
+          "caption": "A frame in feet and inches"
+        },
+        {
+          "src": "/changelog/media/welcome-setup.png",
+          "alt": "Welcome dialog with unit system and coordinate system choices",
+          "caption": "Units and axes on the welcome screen"
+        },
+        {
+          "src": "/changelog/media/aisc-sections.png",
+          "alt": "Section library listing AISC W-shapes in square and quartic inches",
+          "caption": "AISC sections"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Jan Vorisek",
+          "commits": 20,
+          "url": "https://github.com/janvorisek"
+        }
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "title": "Recent Structures, Mechanisms & Support Symbols",
+      "date": "September 29, 2026",
+      "highlights": [
+        "Recent structures in the menu keeps the last 10 structures you cleared or replaced with a link, a file or an example, even after you close the tab. Clearing can now be undone with Ctrl+Z too.",
+        "When a structure can move, EduBeam circles the supports or hinges at fault and swings a dashed outline through the motion, so you can see why it cannot be solved.",
+        "Pick a support by its symbol - pin, roller, fixed, slider and more - in the node dialog, the node menu or the nodes table.",
+        "New here? Show me around points out the main parts of the app, and Draw your first beam walks you through drawing, supporting and loading a beam.",
+        "Choose your coordinate system in Settings: x right and z down, or x right and y up as in most textbooks.",
+        "Also: a crosshair on the rulers on desktop, a Turkish translation, and changing an element's material or cross section in the bottom bar is saved again."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/recent-structures.png",
+          "alt": "Recent structures dialog with three saved structures",
+          "caption": "Recent structures"
+        },
+        {
+          "src": "/changelog/media/hinge-mechanism.png",
+          "alt": "A frame with two hinges, circled, and the dashed outline of its sway",
+          "caption": "Hinge mechanism"
+        },
+        {
+          "src": "/changelog/media/support-symbols.png",
+          "alt": "Support symbols in the node dialog",
+          "caption": "Support symbols"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Jan Vorisek",
+          "commits": 16,
+          "url": "https://github.com/janvorisek"
+        },
+        {
+          "name": "kelidas",
+          "commits": 1,
+          "url": "https://github.com/kelidas"
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "title": "Touch, Speed & Vector Export",
+      "date": "September 22, 2026",
+      "highlights": [
+        "The editor now works with a finger: tap to place, press and hold for the menu, drag to pan, pinch to zoom.",
+        "A tap opens node, element and load properties, and buttons and tooltips grow under a finger.",
+        "Export the drawing as SVG - sharp at any size in Word, LaTeX or Inkscape.",
+        "New number format in Settings: scientific, engineering or automatic, with the decimal separator of your language.",
+        "Large models draw, select and scroll much faster.",
+        "Edit loads straight from the loads table, and set support angles, prescribed rotations and end hinges.",
+        "Fixes to unit conversions in loads, the settings dialog on a phone, and the update prompt."
+      ],
+      "contributors": [
+        {
+          "name": "kelidas",
+          "commits": 52,
+          "url": "https://github.com/kelidas"
+        },
+        {
+          "name": "Jan Vorisek",
+          "commits": 6,
+          "url": "https://github.com/janvorisek"
+        }
+      ]
+    },
+    {
+      "version": "1.1.1",
+      "title": "Solver Errors, Examples & Export",
+      "date": "August 31, 2026",
+      "highlights": [
+        "Models that cannot be solved now say why, naming the node and direction that moves.",
+        "New Examples gallery with ready-made models to open and explore.",
+        "Export the drawing as a PNG at any size, or copy it to the clipboard.",
+        "Export both result tables as CSV or copy them, in the units shown.",
+        "Help icons across the app link to the documentation in your language."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/examples-gallery.png",
+          "alt": "Examples gallery",
+          "caption": "Examples gallery"
+        },
+        {
+          "src": "/changelog/media/export-image.png",
+          "alt": "Export image dialog",
+          "caption": "Export image"
+        },
+        {
+          "src": "/changelog/media/export-results.png",
+          "alt": "Export CSV and copy buttons in the results table",
+          "caption": "Export results"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "title": "Polygonal Cross Sections",
+      "date": "August 30, 2026",
+      "highlights": [
+        "New polygonal cross section editor: draw any shape, with holes, and A, Iy, Iz, Iyz, principal moments, radii of gyration and the ellipse of inertia are computed for you.",
+        "Presets for rectangle, I, T, L, channel, box, circle and pipe; drag vertices, insert or delete them, or type coordinates.",
+        "Shape thumbnails in the cross section table, element menu and selection panel.",
+        "Shapes are saved with the project and share links."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/polygonal-section-editor.png",
+          "alt": "Polygonal cross section editor",
+          "caption": "Polygonal cross section editor",
+          "size": "large"
+        }
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "title": "Smarter Fit to Content & Stability Fixes",
+      "date": "August 29, 2026",
+      "highlights": [
+        "Fit to content is now precise in a single step: labels, load arrows, supports and result diagrams are all accounted for, so the whole structure fills the viewport without clipping or excess margin. Works for single beams too.",
+        "Editing a node or nodal load now respects the selected units - previously coordinates, moments and prescribed rotations could be scaled incorrectly when using mm or kN·m.",
+        "Projects with labels containing accented or non-Latin characters (e.g. Czech, Thai) are now saved and shared correctly instead of being lost on reload.",
+        "Undo/redo works reliably after deleting or restoring entities; edits to materials, cross-sections, supports, hinges and drags are all tracked in one consistent history.",
+        "Deleting a load from the Loads table removes the correct one even after sorting; prescribed displacements can now be selected independently of nodal loads.",
+        "The viewer no longer gets stuck after panning with the mouse button released outside the window.",
+        "Stricter input validation: non-positive E, G, A, Iy, h or k are rejected, zero-length elements can't be created, materials and cross-sections in use can't be deleted, and invalid share links or files no longer wipe the current project.",
+        "Small negative values are now shown in plain notation instead of exponential."
+      ],
+      "media": []
+    },
+    {
+      "version": "1.0.6",
+      "title": "Undo/Redo Rework",
+      "date": "May 21, 2026",
+      "highlights": [
+        "Undo and redo have been reworked to behave more consistently across the app.",
+        "Copy, paste, and delete operations should now be tracked properly and undo as expected."
+      ],
+      "media": []
+    },
+    {
+      "version": "1.0.5",
+      "title": "Element Concentrated Moment Loads",
+      "date": "May 20, 2026",
+      "highlights": [
+        "Added support for concentrated moment loads on beam elements.",
+        "Element load previews now show the concentrated moment symbol and value correctly.",
+        "Preview labels now respect the active force and moment units, including kN and derived moment units."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/element-concentrated-moment-load.png",
+          "alt": "Element concentrated moment load preview",
+          "caption": "Element concentrated moment load"
+        }
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "title": "Free-Point Dimensioning",
+      "date": "March 19, 2026",
+      "highlights": [
+        "Dimensions can now start and end at any point on screen without creating unused FE nodes.",
+        "Dimension endpoints visibly show their snap points and can be dragged directly.",
+        "Endpoint snapping now works reliably during creation and dragging, including free points and node snaps.",
+        "Dimension context menu now supports reversing endpoint order and editing endpoint coordinates directly."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/freedimpoints.gif",
+          "alt": "Free-point dimensioning demo",
+          "caption": "Free-point dimensioning demo"
+        }
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "title": "Linearly Variable Loads & Dimensions",
+      "date": "December 19, 2025",
+      "highlights": [
+        "Added support for linearly variable loads on elements.",
+        "Fixed the ability to add, delete, and select dimensions between nodes.",
+        "Dimensions can be moved with the mouse for better clarity."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/trapezoidal1.png",
+          "alt": "Linearly variable loads - triangular",
+          "caption": "Linearly variable loads - triangular"
+        },
+        {
+          "src": "/changelog/media/trapezoidal2.png",
+          "alt": "Linearly variable loads - trapezoidal",
+          "caption": "Linearly variable loads - trapezoidal"
+        },
+        {
+          "src": "/changelog/media/trapezoidal3.png",
+          "alt": "Linearly variable loads - positive and negative",
+          "caption": "Linearly variable loads - positive and negative"
+        },
+        {
+          "src": "/changelog/media/dimlines1.gif",
+          "alt": "Moving dimensions with mouse",
+          "caption": "Moving dimensions with mouse"
+        },
+        {
+          "src": "/changelog/media/dimlines2.gif",
+          "alt": "Moving dimensions with mouse",
+          "caption": "Moving dimensions with mouse"
+        }
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "title": "Load stacking to improve visibility",
+      "date": "Dec 5, 2025",
+      "highlights": [
+        "Distributed loads now stack correctly when multiple placed on the same element.",
+        "Nodal loads in the same direction now stack on top of each other to improve visibility."
+      ],
+      "media": [
+        {
+          "src": "/changelog/media/stacked-loads.png",
+          "alt": "Stacking of nodal loads illustration",
+          "caption": "Stacked nodal loads"
+        },
+        {
+          "src": "/changelog/media/stacked-loads2.png",
+          "alt": "Stacking of distributed loads illustration",
+          "caption": "Stacked distributed loads"
+        }
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "title": "Changelog",
+      "date": "Dec 4, 2025",
+      "highlights": [
+        "Changelog dialog now shows on app updates with useful release information.",
+        "Supports multiple languages based on user locale."
+      ],
+      "media": []
+    }
+  ]
+}
