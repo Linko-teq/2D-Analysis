@@ -1,0 +1,60 @@
+{
+  "project": "Linkoteq 2D Analysis",
+  "repository": "dehghoon/2D-Analysis",
+  "updatedAt": "2026-11-28",
+  "owner": "GPT-4 orchestration",
+  "scope": "Shared site UI integration; no engineering calculation changes",
+  "core": {
+    "releasedBaselineObserved": "v0.6.0",
+    "integration": "not-implemented",
+    "note": "Standalone EduBeam solver data has not been promoted to Core models/results."
+  },
+  "overallStatus": "beta-visual-integration",
+  "productionReady": false,
+  "baselineCommit": "f5740d9a655c37c572e03b8c2a57709d457401aa",
+  "validation": {
+    "historicalOwnerAcceptedTests": 772,
+    "currentRepositoryTestsPassed": 768,
+    "testFilesPassed": 88,
+    "build": "passed",
+    "lint": "completed; existing formatting warnings",
+    "ci": "inspect GitHub separately",
+    "visualQA": "pending preview verification"
+  },
+  "sharedShell": {
+    "owner": "dehghoon/Main-website",
+    "release": "20261128-2d",
+    "sourceCommit": "dd465fe1dd84589a87fc6b51250b3e46514e5b41",
+    "header": "linkoteq-header",
+    "fonts": [
+      "Source Sans 3",
+      "Geist"
+    ],
+    "logo": "https://www.linkoteq.com/linkoteq-engineering-technology-20261126.svg"
+  },
+  "deployment": {
+    "existingStandaloneUrl": "https://linkoteq-2d-analysis.vercel.app/",
+    "landingPage": "https://www.linkoteq.com/tools/2d-analysis",
+    "note": "Existing public client-side workspace is not an entitlement-protected service."
+  },
+  "blockers": [
+    {
+      "id": "access",
+      "severity": "high",
+      "owner": "GPT-3 / security reviewer",
+      "detail": "Client-side solver has no trusted backend entitlement enforcement; shared header is presentation only. Protected public calculator launch is blocked."
+    },
+    {
+      "id": "gpl-source",
+      "severity": "high",
+      "owner": "application maintainer",
+      "detail": "Private repository is not a publicly accessible corresponding-source offer for the GPL app and GPL dependencies; source distribution must be resolved before launch approval."
+    }
+  ],
+  "limitations": [
+    "Numerical correctness follows prior accepted baseline; this change does not certify engineering design.",
+    "Independent review found moderate file resource-limit and build-dependency findings; see security handoff."
+  ],
+  "rollback": "Revert shared-shell integration in application and Main-website together; retain pinned shared assets for existing deployments.",
+  "nextAction": "Verify visual shell and navigation; resolve entitlement and GPL source distribution before approving protected production execution."
+}

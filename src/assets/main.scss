@@ -1,11 +1,9 @@
 // assets/vuetifyTheme.scss
-$font: 'Barlow', sans-serif;
+$font: 'Source Sans 3', system-ui, sans-serif;
 
 @use 'vuetify' with (
   $body-font-family: $font
 );
-
-@import url('https://fonts.googleapis.com/css?family=Barlow:300,400,500,700|Lobster&display=swap');
 
 :root {
   --mx-menu-backgroud-radius: 8px;
@@ -18,7 +16,7 @@ $font: 'Barlow', sans-serif;
 
 .app-title,
 .edubeam {
-  font-family: 'Lobster', 'Barlow', sans-serif;
+  font-family: var(--lq-heading-font, Geist), system-ui, sans-serif;
   font-weight: normal;
 }
 
@@ -606,5 +604,5 @@ select.mini-select {
 #sentry-feedback {
   --background: rgb(var(--v-theme-primary));
   --font-size: 14px;
-  --font-family: 'Barlow', sans-serif;
+  --font-family: 'Source Sans 3', system-ui, sans-serif;
 }

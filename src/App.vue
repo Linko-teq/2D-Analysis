@@ -545,7 +545,7 @@ const app_commit = APP_COMMIT;
         @click="appStore.drawerOpen = !appStore.drawerOpen"
       ></v-app-bar-nav-icon>
 
-      <div class="app-title ml-3 d-flex align-center" style="user-select: none">Linkoteq 2D Analysis</div>
+      <div class="app-title ml-3 d-flex align-center" style="user-select: none">2D Analysis · Beta</div>
 
       <v-btn
         class="d-none d-sm-inline-flex ml-3"

@@ -216,3 +216,9 @@ Portuguese, Russian, Ukrainian, Turkish, Chinese, Japanese, Korean, Hindi, Indon
 
 EduBeam is free software under the [GPL-3.0](LICENSE).
 
+
+## Linkoteq Design System Compliance
+
+The site-owned `linkoteq-header` Web Component and shell stylesheet are loaded from the immutable `Main-website/public/design-system/releases/20261128-2d` release. The official site logo is `linkoteq-engineering-technology-20261126.svg`; body and heading fonts are Source Sans 3 and Geist. No global navigation markup is duplicated in this application. Tool-specific model controls remain available. The site font used by SVG export is an exact copy of Main-website's OFL-licensed WOFF2 asset, bundled for offline exports.
+
+The main-site menu points to `/tools/2d-analysis`, a Beta preview. This visual shell is not an authorization layer. Public protected-calculator launch remains blocked by backend entitlement integration and accessible GPL corresponding-source distribution. The existing standalone deployment must not be represented as access-controlled or fully production-approved. Revert this integration commit to restore the previous shell.

@@ -17,12 +17,12 @@
 import { createApp, h, nextTick, ref, shallowReactive, type Component } from 'vue';
 import { i18n } from '@/plugins/i18n';
 import type { ViewBox } from './fitBounds';
-// Barlow is the app's own typeface. Inlined into the bundle as a data URI at build time
+// Source Sans 3 is the app's own typeface. Inlined into the bundle as a data URI at build time
 // rather than fetched when an export happens: a runtime fetch has to cross the service
 // worker and hit a hashed asset URL that may belong to an older build, and one failure
 // used to leave every later export in the session without a font. A string constant
 // cannot fail, and it embeds the same face whether or not the machine is online.
-import barlowRegular from '@fontsource/barlow/files/barlow-latin-400-normal.woff2?inline';
+import sourceSans from '@/assets/fonts/source-sans-3-latin.woff2?inline';
 
 /**
  * Properties that carry the viewer's appearance.
@@ -585,10 +585,10 @@ const flattenStyles = (source: Element, clone: Element, context: FlattenContext)
  * it cannot reach the page's web fonts, so without this the labels fall back to
  * whatever sans the machine happens to have and the picture stops matching the editor.
  * An SVG file is in the same position on someone else's machine, only more so — it may
- * be opened somewhere Barlow was never installed.
+ * be opened somewhere Source Sans 3 was never installed.
  */
 export const fontFaceCss = () =>
-  `@font-face{font-family:'Barlow';font-style:normal;font-weight:400;src:url(${barlowRegular}) format('woff2');}`;
+  `@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;src:url(${sourceSans}) format('woff2');}`;
 
 /**
  * Serializes the viewer, keeping its viewBox exactly as it is.

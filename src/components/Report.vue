@@ -329,7 +329,7 @@ const print = async () => {
   const { mm } = paper.value;
   const css = `
 @page { size: ${mm.width}mm ${mm.height}mm; margin: 0; }
-body { font-family: Barlow, sans-serif; font-size: 11pt; color: #000; margin: 0; }
+body { font-family: 'Source Sans 3', sans-serif; font-size: 11pt; color: #000; margin: 0; }
 .page { width: ${mm.width}mm; height: ${mm.height}mm; padding: ${MARGIN_MM}mm; box-sizing: border-box; overflow: hidden; break-after: page; }
 .page:last-child { break-after: auto; }
 .content { display: flex; flex-wrap: wrap; align-content: flex-start; }
