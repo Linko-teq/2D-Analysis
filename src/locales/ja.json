@@ -512,7 +512,7 @@
     }
   },
   "welcome": {
-    "title": "<span class=\"edubeam\">EduBeam</span> へようこそ！ 🚀",
+    "title": "<span class=\"edubeam\">Linkoteq 2D Analysis</span> へようこそ！ 🚀",
     "description": "梁、ラーメン、トラスをモデル化して、描きながら断面力を確認できます。",
     "start": "どのように始めますか？",
     "showAround": "ツアーを見る",

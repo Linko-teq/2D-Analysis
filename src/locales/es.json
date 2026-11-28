@@ -512,7 +512,7 @@
     }
   },
   "welcome": {
-    "title": "¡Bienvenido a <span class=\"edubeam\">EduBeam</span>! 🚀",
+    "title": "¡Bienvenido a <span class=\"edubeam\">Linkoteq 2D Analysis</span>! 🚀",
     "description": "Modela vigas, pórticos y celosías y ve sus esfuerzos internos mientras dibujas.",
     "start": "¿Cómo quieres empezar?",
     "showAround": "Hacer un recorrido",

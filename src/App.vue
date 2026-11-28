@@ -545,7 +545,7 @@ const app_commit = APP_COMMIT;
         @click="appStore.drawerOpen = !appStore.drawerOpen"
       ></v-app-bar-nav-icon>
 
-      <div class="app-title ml-3 d-flex align-center" style="user-select: none">EduBeam</div>
+      <div class="app-title ml-3 d-flex align-center" style="user-select: none">Linkoteq 2D Analysis</div>
 
       <v-btn
         class="d-none d-sm-inline-flex ml-3"
@@ -594,7 +594,7 @@ const app_commit = APP_COMMIT;
       <v-btn
         class="d-none d-sm-inline-flex"
         icon
-        href="https://github.com/janvorisek/edubeam"
+        href="https://github.com/dehghoon/2D-Analysis"
         target="_blank"
         title="GitHub"
         aria-label="GitHub"
@@ -701,18 +701,18 @@ const app_commit = APP_COMMIT;
       <div>
         <a
           class="text-on-surface text-decoration-none font-weight-medium"
-          href="https://github.com/janvorisek/edubeam/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=%5BBUG%5D"
+          href="https://github.com/dehghoon/2D-Analysis/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=%5BBUG%5D"
           target="_blank"
           >{{ $t("footer.reportIssue") }}</a
         >
         <a
           class="text-on-surface text-decoration-none font-weight-medium ml-3"
-          href="https://github.com/janvorisek/edubeam/issues/new?assignees=&labels=&projects=&template=feature_request.md&title="
+          href="https://github.com/dehghoon/2D-Analysis/issues/new?assignees=&labels=&projects=&template=feature_request.md&title="
           target="_blank"
           >{{ $t("footer.requestFeature") }}</a
         >
       </div>
-      <div>edubeam v{{ app_version }} {{ $t("footer.released") }} {{ app_released }}</div>
+      <div>Linkoteq 2D Analysis · Based on EduBeam (GPL-3.0) · v{{ app_version }} {{ $t("footer.released") }} {{ app_released }}</div>
     </div> -->
     <ReloadPrompt />
     <LanguageOffer />
